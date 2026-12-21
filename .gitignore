@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.env
+
+# local data of a run outside Docker
+api/data/
+node_modules/
+.next/
+.ruff_cache/
