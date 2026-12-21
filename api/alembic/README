@@ -1,0 +1,5 @@
+Alembic migrations of the Course Catalog database (a single PostgreSQL database).
+
+Every schema change is a new file in versions/, numbered in order (0001, 0002, ...).
+The API container applies them at start with "alembic upgrade head".
+"alembic check" confirms that the models and the migrations agree.
